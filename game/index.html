@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duel Elemen — Bara vs Ombak</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Duel Elemen</h1>
+  <p>Bara vs Ombak &mdash; duel dua pemain di panggung batu tepi pantai saat senja</p>
+</header>
+
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <button id="muteBtn" type="button" title="Bisukan / nyalakan suara (M)">Suara: Nyala</button>
+</div>
+
+<footer>
+  <p><strong>Bara (Pemain 1):</strong> A / D jalan &middot; W lompat &middot; S blok &middot; F pukul &middot; G tendang &middot; H proyektil</p>
+  <p><span class="p2"><strong>Ombak (Pemain 2):</strong> &larr; / &rarr; jalan &middot; &uarr; lompat &middot; &darr; blok &middot; , pukul &middot; . tendang &middot; / proyektil</span></p>
+  <p>Esc / P jeda &middot; Enter ronde berikutnya &middot; R ulangi pertandingan &middot; M bisu</p>
+</footer>
+
+<script src="game.js"></script>
+</body>
+</html>
